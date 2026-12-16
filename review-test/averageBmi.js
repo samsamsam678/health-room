@@ -5,3 +5,7 @@ export function averageBmi(records) {
   }
   return total / records.length;
 }
+
+export function latestRecord(records) {
+  return records[records.length];
+}
